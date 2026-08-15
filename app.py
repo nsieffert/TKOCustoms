@@ -1,9 +1,5 @@
-from flask import Flask, render_template, redirect, jsonify
-from flask import Flask, request, render_template_string
-import smtplib
-from email.mime.text import MIMEText
-from email.mime.multipart import MIMEMultipart
-import os
+from flask import render_template
+from flask import Flask, request
 
 
 app = Flask(__name__)
@@ -12,6 +8,12 @@ application = app
 @app.route('/')
 def index():
     return render_template('index.html')
+
+
+@app.route('/home')
+def home():
+    return render_template('home.html')
+
 
 @app.route('/about')
 def about():
@@ -25,9 +27,20 @@ def contact():
 def knives():
     return render_template('knives.html')
 
-@app.route('/leather')
-def leather():
-    return render_template('leather.html')
+@app.route('/sheaths')
+def sheaths():
+    return render_template('sheaths.html')
+
+@app.route('/holsters')
+def holsters():
+    return render_template('holsters.html')
+
+
+@app.route('/more')
+def more():
+    return render_template('more.html')
+
+
 
 
 if __name__ == '__main__':
