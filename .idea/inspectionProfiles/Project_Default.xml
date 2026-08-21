@@ -1,0 +1,51 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="HtmlUnknownTag" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="myValues">
+        <value>
+          <list size="7">
+            <item index="0" class="java.lang.String" itemvalue="nobr" />
+            <item index="1" class="java.lang.String" itemvalue="noembed" />
+            <item index="2" class="java.lang.String" itemvalue="comment" />
+            <item index="3" class="java.lang.String" itemvalue="noscript" />
+            <item index="4" class="java.lang.String" itemvalue="embed" />
+            <item index="5" class="java.lang.String" itemvalue="script" />
+            <item index="6" class="java.lang.String" itemvalue="py-script" />
+          </list>
+        </value>
+      </option>
+      <option name="myCustomValuesEnabled" value="true" />
+    </inspection_tool>
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="google-ai-generativelanguage" />
+          <option value="langchain" />
+          <option value="langchain-google-genai" />
+          <option value="python-dotenv" />
+          <option value="requests" />
+          <option value="langgraph" />
+          <option value="Flask" />
+          <option value="google-api-python-client" />
+          <option value="smtplib" />
+          <option value="Flask.render_template" />
+          <option value="Flask.request" />
+          <option value="Flask.redirect" />
+          <option value="flash" />
+          <option value="url_for" />
+          <option value="MIMEText" />
+          <option value="MIMEMultipart" />
+          <option value="os" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="mysite.*" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
